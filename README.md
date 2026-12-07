@@ -61,3 +61,6 @@ Funcionalidades
 - Eliminación del último dígito.
 - Reinicio de la calculadora.
 - Entrada de datos mediante teclado.
+
+Integrantes:
+Angy Xiomara Riofrio Saavedra.
